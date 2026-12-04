@@ -9,7 +9,7 @@ authors:
     # orcid: "https://orcid.org/TODO"
 version: 1.0.0
 license: MIT
-# doi: TODO (filled in after the Zenodo release)
+doi: 10.5281/zenodo.24846489
 repository-code: "https://github.com/guenodz/phishfs-sparse-init-pruning"
 keywords:
   - feature selection
