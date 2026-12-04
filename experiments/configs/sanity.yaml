@@ -1,0 +1,8 @@
+# Optimizer sanity check on benchmark functions. Only the `sanity` section is
+# read by the sanity script; the rest of the config keeps its defaults.
+sanity:
+  functions: [F1, F5, F9, F10, F11, F12]
+  dim: 30
+  pop: 30
+  iters: 500
+  runs: 30

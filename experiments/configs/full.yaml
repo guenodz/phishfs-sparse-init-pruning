@@ -1,0 +1,10 @@
+# Full run: every value equals DEFAULTS (design spec section 7), stated explicitly.
+runs: 20
+pop_size: 20
+budget: 2000
+alpha: 0.99
+alpha_sweep: [0.9, 0.95, 0.999]
+sweep_methods: [abhho, bhho]
+sweep_runs: 20
+ablation_methods: [bhho_xi]
+workers: 10

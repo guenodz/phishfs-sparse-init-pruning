@@ -1,0 +1,356 @@
+dataset,feature,tier,note
+hannousse2021,length_url,url,lexical URL feature
+hannousse2021,length_hostname,url,lexical URL feature
+hannousse2021,ip,url,lexical URL feature
+hannousse2021,nb_dots,url,lexical URL feature
+hannousse2021,nb_hyphens,url,lexical URL feature
+hannousse2021,nb_at,url,lexical URL feature
+hannousse2021,nb_qm,url,lexical URL feature
+hannousse2021,nb_and,url,lexical URL feature
+hannousse2021,nb_eq,url,lexical URL feature
+hannousse2021,nb_underscore,url,lexical URL feature
+hannousse2021,nb_tilde,url,lexical URL feature
+hannousse2021,nb_percent,url,lexical URL feature
+hannousse2021,nb_slash,url,lexical URL feature
+hannousse2021,nb_star,url,lexical URL feature
+hannousse2021,nb_colon,url,lexical URL feature
+hannousse2021,nb_comma,url,lexical URL feature
+hannousse2021,nb_semicolumn,url,lexical URL feature
+hannousse2021,nb_dollar,url,lexical URL feature
+hannousse2021,nb_space,url,lexical URL feature
+hannousse2021,nb_www,url,lexical URL feature
+hannousse2021,nb_com,url,lexical URL feature
+hannousse2021,nb_dslash,url,lexical URL feature
+hannousse2021,http_in_path,url,lexical URL feature
+hannousse2021,https_token,url,lexical URL feature
+hannousse2021,ratio_digits_url,url,lexical URL feature
+hannousse2021,ratio_digits_host,url,lexical URL feature
+hannousse2021,punycode,url,lexical URL feature
+hannousse2021,port,url,lexical URL feature
+hannousse2021,tld_in_path,url,lexical URL feature
+hannousse2021,tld_in_subdomain,url,lexical URL feature
+hannousse2021,abnormal_subdomain,url,lexical URL feature
+hannousse2021,nb_subdomains,url,lexical URL feature
+hannousse2021,prefix_suffix,url,lexical URL feature
+hannousse2021,random_domain,url,lexical URL feature
+hannousse2021,shortening_service,url,lexical URL feature
+hannousse2021,path_extension,url,lexical URL feature
+hannousse2021,nb_redirection,page,HTTP request (redirect chain)
+hannousse2021,nb_external_redirection,page,HTTP request (redirect chain)
+hannousse2021,length_words_raw,url,lexical URL feature
+hannousse2021,char_repeat,url,lexical URL feature
+hannousse2021,shortest_words_raw,url,lexical URL feature
+hannousse2021,shortest_word_host,url,lexical URL feature
+hannousse2021,shortest_word_path,url,lexical URL feature
+hannousse2021,longest_words_raw,url,lexical URL feature
+hannousse2021,longest_word_host,url,lexical URL feature
+hannousse2021,longest_word_path,url,lexical URL feature
+hannousse2021,avg_words_raw,url,lexical URL feature
+hannousse2021,avg_word_host,url,lexical URL feature
+hannousse2021,avg_word_path,url,lexical URL feature
+hannousse2021,phish_hints,url,lexical URL feature
+hannousse2021,domain_in_brand,url,lexical URL feature
+hannousse2021,brand_in_subdomain,url,lexical URL feature
+hannousse2021,brand_in_path,url,lexical URL feature
+hannousse2021,suspecious_tld,url,lexical URL feature
+hannousse2021,statistical_report,external,phishing statistics report (host/IP blacklist)
+hannousse2021,nb_hyperlinks,page,content-based (HTML)
+hannousse2021,ratio_intHyperlinks,page,content-based (HTML)
+hannousse2021,ratio_extHyperlinks,page,content-based (HTML)
+hannousse2021,nb_extCSS,page,content-based (HTML)
+hannousse2021,ratio_extRedirection,page,content-based (HTML)
+hannousse2021,ratio_extErrors,page,content-based (HTML)
+hannousse2021,login_form,page,content-based (HTML)
+hannousse2021,external_favicon,page,content-based (HTML)
+hannousse2021,links_in_tags,page,content-based (HTML)
+hannousse2021,ratio_intMedia,page,content-based (HTML)
+hannousse2021,ratio_extMedia,page,content-based (HTML)
+hannousse2021,iframe,page,content-based (HTML)
+hannousse2021,popup_window,page,content-based (HTML)
+hannousse2021,safe_anchor,page,content-based (HTML)
+hannousse2021,onmouseover,page,content-based (HTML)
+hannousse2021,right_clic,page,content-based (HTML)
+hannousse2021,empty_title,page,content-based (HTML)
+hannousse2021,domain_in_title,page,content-based (HTML)
+hannousse2021,domain_with_copyright,page,content-based (HTML)
+hannousse2021,whois_registered_domain,external,WHOIS
+hannousse2021,domain_registration_length,external,WHOIS
+hannousse2021,domain_age,external,WHOIS
+hannousse2021,web_traffic,external,traffic rank service
+hannousse2021,dns_record,external,DNS lookup
+hannousse2021,google_index,external,search-engine index
+hannousse2021,page_rank,external,page-rank service
+phiusiil,URLLength,url,lexical URL feature
+phiusiil,DomainLength,url,lexical URL feature
+phiusiil,IsDomainIP,url,lexical URL feature
+phiusiil,URLSimilarityIndex,url,lexical URL feature
+phiusiil,CharContinuationRate,url,lexical URL feature
+phiusiil,TLDLegitimateProb,url,lexical URL feature
+phiusiil,URLCharProb,url,lexical URL feature
+phiusiil,TLDLength,url,lexical URL feature
+phiusiil,NoOfSubDomain,url,lexical URL feature
+phiusiil,HasObfuscation,url,lexical URL feature
+phiusiil,NoOfObfuscatedChar,url,lexical URL feature
+phiusiil,ObfuscationRatio,url,lexical URL feature
+phiusiil,NoOfLettersInURL,url,lexical URL feature
+phiusiil,LetterRatioInURL,url,lexical URL feature
+phiusiil,NoOfDegitsInURL,url,lexical URL feature
+phiusiil,DegitRatioInURL,url,lexical URL feature
+phiusiil,NoOfEqualsInURL,url,lexical URL feature
+phiusiil,NoOfQMarkInURL,url,lexical URL feature
+phiusiil,NoOfAmpersandInURL,url,lexical URL feature
+phiusiil,NoOfOtherSpecialCharsInURL,url,lexical URL feature
+phiusiil,SpacialCharRatioInURL,url,lexical URL feature
+phiusiil,IsHTTPS,url,lexical URL feature
+phiusiil,LineOfCode,page,page/HTML feature
+phiusiil,LargestLineLength,page,page/HTML feature
+phiusiil,HasTitle,page,page/HTML feature
+phiusiil,DomainTitleMatchScore,page,page/HTML feature
+phiusiil,URLTitleMatchScore,page,page/HTML feature
+phiusiil,HasFavicon,page,page/HTML feature
+phiusiil,Robots,page,page/HTML feature
+phiusiil,IsResponsive,page,page/HTML feature
+phiusiil,NoOfURLRedirect,page,page/HTML feature
+phiusiil,NoOfSelfRedirect,page,page/HTML feature
+phiusiil,HasDescription,page,page/HTML feature
+phiusiil,NoOfPopup,page,page/HTML feature
+phiusiil,NoOfiFrame,page,page/HTML feature
+phiusiil,HasExternalFormSubmit,page,page/HTML feature
+phiusiil,HasSocialNet,page,page/HTML feature
+phiusiil,HasSubmitButton,page,page/HTML feature
+phiusiil,HasHiddenFields,page,page/HTML feature
+phiusiil,HasPasswordField,page,page/HTML feature
+phiusiil,Bank,page,page/HTML feature
+phiusiil,Pay,page,page/HTML feature
+phiusiil,Crypto,page,page/HTML feature
+phiusiil,HasCopyrightInfo,page,page/HTML feature
+phiusiil,NoOfImage,page,page/HTML feature
+phiusiil,NoOfCSS,page,page/HTML feature
+phiusiil,NoOfJS,page,page/HTML feature
+phiusiil,NoOfSelfRef,page,page/HTML feature
+phiusiil,NoOfEmptyRef,page,page/HTML feature
+phiusiil,NoOfExternalRef,page,page/HTML feature
+phiusiil_nosim,URLLength,url,lexical URL feature
+phiusiil_nosim,DomainLength,url,lexical URL feature
+phiusiil_nosim,IsDomainIP,url,lexical URL feature
+phiusiil_nosim,CharContinuationRate,url,lexical URL feature
+phiusiil_nosim,TLDLegitimateProb,url,lexical URL feature
+phiusiil_nosim,URLCharProb,url,lexical URL feature
+phiusiil_nosim,TLDLength,url,lexical URL feature
+phiusiil_nosim,NoOfSubDomain,url,lexical URL feature
+phiusiil_nosim,HasObfuscation,url,lexical URL feature
+phiusiil_nosim,NoOfObfuscatedChar,url,lexical URL feature
+phiusiil_nosim,ObfuscationRatio,url,lexical URL feature
+phiusiil_nosim,NoOfLettersInURL,url,lexical URL feature
+phiusiil_nosim,LetterRatioInURL,url,lexical URL feature
+phiusiil_nosim,NoOfDegitsInURL,url,lexical URL feature
+phiusiil_nosim,DegitRatioInURL,url,lexical URL feature
+phiusiil_nosim,NoOfEqualsInURL,url,lexical URL feature
+phiusiil_nosim,NoOfQMarkInURL,url,lexical URL feature
+phiusiil_nosim,NoOfAmpersandInURL,url,lexical URL feature
+phiusiil_nosim,NoOfOtherSpecialCharsInURL,url,lexical URL feature
+phiusiil_nosim,SpacialCharRatioInURL,url,lexical URL feature
+phiusiil_nosim,IsHTTPS,url,lexical URL feature
+phiusiil_nosim,LineOfCode,page,page/HTML feature
+phiusiil_nosim,LargestLineLength,page,page/HTML feature
+phiusiil_nosim,HasTitle,page,page/HTML feature
+phiusiil_nosim,DomainTitleMatchScore,page,page/HTML feature
+phiusiil_nosim,URLTitleMatchScore,page,page/HTML feature
+phiusiil_nosim,HasFavicon,page,page/HTML feature
+phiusiil_nosim,Robots,page,page/HTML feature
+phiusiil_nosim,IsResponsive,page,page/HTML feature
+phiusiil_nosim,NoOfURLRedirect,page,page/HTML feature
+phiusiil_nosim,NoOfSelfRedirect,page,page/HTML feature
+phiusiil_nosim,HasDescription,page,page/HTML feature
+phiusiil_nosim,NoOfPopup,page,page/HTML feature
+phiusiil_nosim,NoOfiFrame,page,page/HTML feature
+phiusiil_nosim,HasExternalFormSubmit,page,page/HTML feature
+phiusiil_nosim,HasSocialNet,page,page/HTML feature
+phiusiil_nosim,HasSubmitButton,page,page/HTML feature
+phiusiil_nosim,HasHiddenFields,page,page/HTML feature
+phiusiil_nosim,HasPasswordField,page,page/HTML feature
+phiusiil_nosim,Bank,page,page/HTML feature
+phiusiil_nosim,Pay,page,page/HTML feature
+phiusiil_nosim,Crypto,page,page/HTML feature
+phiusiil_nosim,HasCopyrightInfo,page,page/HTML feature
+phiusiil_nosim,NoOfImage,page,page/HTML feature
+phiusiil_nosim,NoOfCSS,page,page/HTML feature
+phiusiil_nosim,NoOfJS,page,page/HTML feature
+phiusiil_nosim,NoOfSelfRef,page,page/HTML feature
+phiusiil_nosim,NoOfEmptyRef,page,page/HTML feature
+phiusiil_nosim,NoOfExternalRef,page,page/HTML feature
+tan2018,NumDots,url,lexical URL feature
+tan2018,SubdomainLevel,url,lexical URL feature
+tan2018,PathLevel,url,lexical URL feature
+tan2018,UrlLength,url,lexical URL feature
+tan2018,NumDash,url,lexical URL feature
+tan2018,NumDashInHostname,url,lexical URL feature
+tan2018,AtSymbol,url,lexical URL feature
+tan2018,TildeSymbol,url,lexical URL feature
+tan2018,NumUnderscore,url,lexical URL feature
+tan2018,NumPercent,url,lexical URL feature
+tan2018,NumQueryComponents,url,lexical URL feature
+tan2018,NumAmpersand,url,lexical URL feature
+tan2018,NumHash,url,lexical URL feature
+tan2018,NumNumericChars,url,lexical URL feature
+tan2018,NoHttps,url,lexical URL feature
+tan2018,RandomString,url,lexical URL feature
+tan2018,IpAddress,url,lexical URL feature
+tan2018,DomainInSubdomains,url,lexical URL feature
+tan2018,DomainInPaths,url,lexical URL feature
+tan2018,HostnameLength,url,lexical URL feature
+tan2018,PathLength,url,lexical URL feature
+tan2018,QueryLength,url,lexical URL feature
+tan2018,DoubleSlashInPath,url,lexical URL feature
+tan2018,NumSensitiveWords,url,lexical URL feature
+tan2018,EmbeddedBrandName,page,HTML feature
+tan2018,PctExtHyperlinks,page,HTML feature
+tan2018,PctExtResourceUrls,page,HTML feature
+tan2018,ExtFavicon,page,HTML feature
+tan2018,InsecureForms,page,HTML feature
+tan2018,RelativeFormAction,page,HTML feature
+tan2018,ExtFormAction,page,HTML feature
+tan2018,AbnormalFormAction,page,HTML feature
+tan2018,PctNullSelfRedirectHyperlinks,page,HTML feature
+tan2018,FrequentDomainNameMismatch,page,HTML feature
+tan2018,FakeLinkInStatusBar,page,HTML feature
+tan2018,RightClickDisabled,page,HTML feature
+tan2018,PopUpWindow,page,HTML feature
+tan2018,SubmitInfoToEmail,page,HTML feature
+tan2018,IframeOrFrame,page,HTML feature
+tan2018,MissingTitle,page,HTML feature
+tan2018,ImagesOnlyInForm,page,HTML feature
+tan2018,SubdomainLevelRT,url,lexical URL feature
+tan2018,UrlLengthRT,url,lexical URL feature
+tan2018,PctExtResourceUrlsRT,page,HTML feature
+tan2018,AbnormalExtFormActionR,page,HTML feature
+tan2018,ExtMetaScriptLinkRT,page,HTML feature
+tan2018,PctExtNullSelfRedirectHyperlinksRT,page,HTML feature
+uci_phish,having_IP_Address,url,lexical URL feature
+uci_phish,URL_Length,url,lexical URL feature
+uci_phish,Shortining_Service,url,lexical URL feature
+uci_phish,having_At_Symbol,url,lexical URL feature
+uci_phish,double_slash_redirecting,url,lexical URL feature
+uci_phish,Prefix_Suffix,url,lexical URL feature
+uci_phish,having_Sub_Domain,url,lexical URL feature
+uci_phish,SSLfinal_State,page,TLS certificate of the site
+uci_phish,Domain_registeration_length,external,WHOIS
+uci_phish,Favicon,page,abnormal / HTML-JavaScript group
+uci_phish,port,page,probes the server's open ports
+uci_phish,HTTPS_token,url,lexical URL feature
+uci_phish,Request_URL,page,abnormal / HTML-JavaScript group
+uci_phish,URL_of_Anchor,page,abnormal / HTML-JavaScript group
+uci_phish,Links_in_tags,page,abnormal / HTML-JavaScript group
+uci_phish,SFH,page,abnormal / HTML-JavaScript group
+uci_phish,Submitting_to_email,page,abnormal / HTML-JavaScript group
+uci_phish,Abnormal_URL,external,compares host name with WHOIS identity
+uci_phish,Redirect,page,abnormal / HTML-JavaScript group
+uci_phish,on_mouseover,page,abnormal / HTML-JavaScript group
+uci_phish,RightClick,page,abnormal / HTML-JavaScript group
+uci_phish,popUpWidnow,page,abnormal / HTML-JavaScript group
+uci_phish,Iframe,page,abnormal / HTML-JavaScript group
+uci_phish,age_of_domain,external,WHOIS
+uci_phish,DNSRecord,external,DNS lookup
+uci_phish,web_traffic,external,traffic rank service
+uci_phish,Page_Rank,external,page-rank service
+uci_phish,Google_Index,external,search-engine index
+uci_phish,Links_pointing_to_page,external,backlink search
+uci_phish,Statistical_report,external,phishing statistics report (host/IP blacklist)
+vrbancic2020,qty_dot_url,url,lexical URL feature
+vrbancic2020,qty_hyphen_url,url,lexical URL feature
+vrbancic2020,qty_underline_url,url,lexical URL feature
+vrbancic2020,qty_slash_url,url,lexical URL feature
+vrbancic2020,qty_questionmark_url,url,lexical URL feature
+vrbancic2020,qty_equal_url,url,lexical URL feature
+vrbancic2020,qty_at_url,url,lexical URL feature
+vrbancic2020,qty_and_url,url,lexical URL feature
+vrbancic2020,qty_exclamation_url,url,lexical URL feature
+vrbancic2020,qty_space_url,url,lexical URL feature
+vrbancic2020,qty_tilde_url,url,lexical URL feature
+vrbancic2020,qty_comma_url,url,lexical URL feature
+vrbancic2020,qty_plus_url,url,lexical URL feature
+vrbancic2020,qty_asterisk_url,url,lexical URL feature
+vrbancic2020,qty_hashtag_url,url,lexical URL feature
+vrbancic2020,qty_dollar_url,url,lexical URL feature
+vrbancic2020,qty_percent_url,url,lexical URL feature
+vrbancic2020,qty_tld_url,url,lexical URL feature
+vrbancic2020,length_url,url,lexical URL feature
+vrbancic2020,qty_dot_domain,url,lexical URL feature
+vrbancic2020,qty_hyphen_domain,url,lexical URL feature
+vrbancic2020,qty_underline_domain,url,lexical URL feature
+vrbancic2020,qty_at_domain,url,lexical URL feature
+vrbancic2020,qty_vowels_domain,url,lexical URL feature
+vrbancic2020,domain_length,url,lexical URL feature
+vrbancic2020,domain_in_ip,url,lexical URL feature
+vrbancic2020,server_client_domain,url,lexical URL feature
+vrbancic2020,qty_dot_directory,url,lexical URL feature
+vrbancic2020,qty_hyphen_directory,url,lexical URL feature
+vrbancic2020,qty_underline_directory,url,lexical URL feature
+vrbancic2020,qty_slash_directory,url,lexical URL feature
+vrbancic2020,qty_questionmark_directory,url,lexical URL feature
+vrbancic2020,qty_equal_directory,url,lexical URL feature
+vrbancic2020,qty_at_directory,url,lexical URL feature
+vrbancic2020,qty_and_directory,url,lexical URL feature
+vrbancic2020,qty_exclamation_directory,url,lexical URL feature
+vrbancic2020,qty_space_directory,url,lexical URL feature
+vrbancic2020,qty_tilde_directory,url,lexical URL feature
+vrbancic2020,qty_comma_directory,url,lexical URL feature
+vrbancic2020,qty_plus_directory,url,lexical URL feature
+vrbancic2020,qty_asterisk_directory,url,lexical URL feature
+vrbancic2020,qty_hashtag_directory,url,lexical URL feature
+vrbancic2020,qty_dollar_directory,url,lexical URL feature
+vrbancic2020,qty_percent_directory,url,lexical URL feature
+vrbancic2020,directory_length,url,lexical URL feature
+vrbancic2020,qty_dot_file,url,lexical URL feature
+vrbancic2020,qty_hyphen_file,url,lexical URL feature
+vrbancic2020,qty_underline_file,url,lexical URL feature
+vrbancic2020,qty_slash_file,url,lexical URL feature
+vrbancic2020,qty_questionmark_file,url,lexical URL feature
+vrbancic2020,qty_equal_file,url,lexical URL feature
+vrbancic2020,qty_at_file,url,lexical URL feature
+vrbancic2020,qty_and_file,url,lexical URL feature
+vrbancic2020,qty_exclamation_file,url,lexical URL feature
+vrbancic2020,qty_space_file,url,lexical URL feature
+vrbancic2020,qty_tilde_file,url,lexical URL feature
+vrbancic2020,qty_comma_file,url,lexical URL feature
+vrbancic2020,qty_plus_file,url,lexical URL feature
+vrbancic2020,qty_asterisk_file,url,lexical URL feature
+vrbancic2020,qty_hashtag_file,url,lexical URL feature
+vrbancic2020,qty_dollar_file,url,lexical URL feature
+vrbancic2020,qty_percent_file,url,lexical URL feature
+vrbancic2020,file_length,url,lexical URL feature
+vrbancic2020,qty_dot_params,url,lexical URL feature
+vrbancic2020,qty_hyphen_params,url,lexical URL feature
+vrbancic2020,qty_underline_params,url,lexical URL feature
+vrbancic2020,qty_slash_params,url,lexical URL feature
+vrbancic2020,qty_questionmark_params,url,lexical URL feature
+vrbancic2020,qty_equal_params,url,lexical URL feature
+vrbancic2020,qty_at_params,url,lexical URL feature
+vrbancic2020,qty_and_params,url,lexical URL feature
+vrbancic2020,qty_exclamation_params,url,lexical URL feature
+vrbancic2020,qty_space_params,url,lexical URL feature
+vrbancic2020,qty_tilde_params,url,lexical URL feature
+vrbancic2020,qty_comma_params,url,lexical URL feature
+vrbancic2020,qty_plus_params,url,lexical URL feature
+vrbancic2020,qty_asterisk_params,url,lexical URL feature
+vrbancic2020,qty_hashtag_params,url,lexical URL feature
+vrbancic2020,qty_dollar_params,url,lexical URL feature
+vrbancic2020,qty_percent_params,url,lexical URL feature
+vrbancic2020,params_length,url,lexical URL feature
+vrbancic2020,tld_present_params,url,lexical URL feature
+vrbancic2020,qty_params,url,lexical URL feature
+vrbancic2020,email_in_url,url,lexical URL feature
+vrbancic2020,time_response,page,request to the site
+vrbancic2020,domain_spf,external,DNS/ASN lookup
+vrbancic2020,asn_ip,external,DNS/ASN lookup
+vrbancic2020,time_domain_activation,external,WHOIS
+vrbancic2020,time_domain_expiration,external,WHOIS
+vrbancic2020,qty_ip_resolved,external,DNS/ASN lookup
+vrbancic2020,qty_nameservers,external,DNS/ASN lookup
+vrbancic2020,qty_mx_servers,external,DNS/ASN lookup
+vrbancic2020,ttl_hostname,external,DNS/ASN lookup
+vrbancic2020,tls_ssl_certificate,page,request to the site
+vrbancic2020,qty_redirects,page,request to the site
+vrbancic2020,url_google_index,external,search-engine index
+vrbancic2020,domain_google_index,external,search-engine index
+vrbancic2020,url_shortened,external,listed by the authors as an external-service feature

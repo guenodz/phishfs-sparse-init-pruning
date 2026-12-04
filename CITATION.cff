@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite the paper and this archived release."
+title: "Filter-guided sparse initialization and best-solution pruning for wrapper feature selection in phishing detection: code and results"
+type: software
+authors:
+  - family-names: Guendouz
+    given-names: Mohamed
+    # affiliation: TODO
+    # orcid: "https://orcid.org/TODO"
+version: 1.0.0
+license: MIT
+# doi: TODO (filled in after the Zenodo release)
+# repository-code: TODO (GitHub URL)
+keywords:
+  - feature selection
+  - metaheuristics
+  - phishing detection
+  - wrapper methods

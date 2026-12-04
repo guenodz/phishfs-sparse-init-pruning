@@ -1,0 +1,5 @@
+# Pilot: full settings, one run, main block only (no alpha sweep, no ablation).
+runs: 1
+sweep_runs: 0
+ablation_methods: []
+results_dir: results_pilot

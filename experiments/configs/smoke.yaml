@@ -1,0 +1,8 @@
+# Smoke test: two small datasets, tiny budget, separate results dir.
+datasets: [uci_phish, tan2018]
+runs: 2
+budget: 100
+sweep_runs: 1
+dnn:
+  max_epochs: 5
+results_dir: results_smoke

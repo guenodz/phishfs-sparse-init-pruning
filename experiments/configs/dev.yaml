@@ -1,0 +1,46 @@
+# Development study (spec 6): choose the proposed method's core and settings on three
+# non-phishing UCI datasets only, by the pre-registered rule in phishfs.dev_select.
+#   uv run python -m phishfs.run --config configs/dev.yaml
+#   uv run python -m phishfs.dev_select --results results_dev --config configs/dev.yaml
+# 24 grid configurations (core x {e, e23} x rho x s; Amendment A) vs six reference baselines.
+datasets: [dev_spambase, dev_ionosphere, dev_musk]
+runs: 10
+classifiers: [xgb]
+main_methods:
+  # E1+E2+E3
+  - dbo_e@r0.10_s0.10
+  - dbo_e@r0.10_s0.25
+  - dbo_e@r0.25_s0.10
+  - dbo_e@r0.25_s0.25
+  - so_e@r0.10_s0.10
+  - so_e@r0.10_s0.25
+  - so_e@r0.25_s0.10
+  - so_e@r0.25_s0.25
+  - wo_e@r0.10_s0.10
+  - wo_e@r0.10_s0.25
+  - wo_e@r0.25_s0.10
+  - wo_e@r0.25_s0.25
+  # E2+E3 (no E1)
+  - dbo_e23@r0.10_s0.10
+  - dbo_e23@r0.10_s0.25
+  - dbo_e23@r0.25_s0.10
+  - dbo_e23@r0.25_s0.25
+  - so_e23@r0.10_s0.10
+  - so_e23@r0.10_s0.25
+  - so_e23@r0.25_s0.10
+  - so_e23@r0.25_s0.25
+  - wo_e23@r0.10_s0.10
+  - wo_e23@r0.10_s0.25
+  - wo_e23@r0.25_s0.10
+  - wo_e23@r0.25_s0.25
+  # reference baselines (the best of these per dataset is the comparison point)
+  - ga
+  - bhho
+  - bpso
+  - dbo_plain
+  - so_plain
+  - wo_plain
+reference_method: null
+ablation_methods: []
+sweep_runs: 0
+results_dir: results_dev

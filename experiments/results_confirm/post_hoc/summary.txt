@@ -1,0 +1,6 @@
+POST-HOC / EXPLORATORY analyses (not part of the planned analysis).
+Equivalence (Wilcoxon TOST, margin +/-0.01 MCC, Holm per dataset): 23/36 cells equivalent.
+90% t-CI of the paired MCC difference inside +/-0.01: 30/36 cells.
+Per optimizer (equivalent cells): GA 3/6, PSO 4/6, GWO 3/6, DBO 4/6, SO 4/6, WO 5/6
+Not equivalent: PSO@uci_phish d=-0.0136 CI[-0.0188,-0.0084] p_holm=1.000; GWO@uci_phish d=-0.0064 CI[-0.0131,+0.0004] p_holm=0.984; DBO@uci_phish d=-0.0092 CI[-0.0157,-0.0027] p_holm=1.000; SO@uci_phish d=-0.0074 CI[-0.0128,-0.0021] p_holm=0.984; GA@tan2018 d=-0.0046 CI[-0.0105,+0.0013] p_holm=0.193; SO@tan2018 d=-0.0068 CI[-0.0103,-0.0032] p_holm=0.193; GA@hannousse2021 d=-0.0060 CI[-0.0088,-0.0033] p_holm=0.056; GWO@hannousse2021 d=-0.0053 CI[-0.0093,-0.0013] p_holm=0.065; WO@hannousse2021 d=+0.0032 CI[-0.0022,+0.0087] p_holm=0.056; GA@vrbancic2020 d=-0.0059 CI[-0.0088,-0.0030] p_holm=0.074; PSO@vrbancic2020 d=-0.0058 CI[-0.0085,-0.0032] p_holm=0.074; GWO@vrbancic2020 d=-0.0062 CI[-0.0096,-0.0028] p_holm=0.105; DBO@vrbancic2020 d=-0.0063 CI[-0.0099,-0.0026] p_holm=0.105
+Spearman(plain features, reduction %) = -0.04 (p=0.81); Spearman(plain fraction of D, reduction %) = -0.38 (p=0.023); n=36.

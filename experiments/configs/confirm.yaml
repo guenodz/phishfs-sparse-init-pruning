@@ -1,0 +1,38 @@
+# Confirmatory study (phase 3): E2' + E3' (no E1) at rho = 0.25, s = 0.10 on six optimizers, each
+# paired with its plain counterpart, on the six main datasets. Runs are 101-110 so the splits and
+# seeds are fresh (the exploratory study used runs 1-10).
+#   uv run python -m phishfs.run --config configs/confirm.yaml
+datasets: [phiusiil, phiusiil_nosim, uci_phish, tan2018, hannousse2021, vrbancic2020]
+runs: 10
+run_offset: 100
+classifiers: [xgb, rf, lr]
+main_methods:
+  - ga
+  - ga_e@r0.25_s0.10
+  - bpso
+  - bpso_e23@r0.25_s0.10
+  - bgwo
+  - bgwo_e23@r0.25_s0.10
+  - dbo_plain
+  - dbo_e23@r0.25_s0.10
+  - so_plain
+  - so_e23@r0.25_s0.10
+  - wo_plain
+  - wo_e23@r0.25_s0.10
+  - mi
+  - l1lr
+  - all
+enhancement_pairs:
+  - [ga, ga_e@r0.25_s0.10]
+  - [bpso, bpso_e23@r0.25_s0.10]
+  - [bgwo, bgwo_e23@r0.25_s0.10]
+  - [dbo_plain, dbo_e23@r0.25_s0.10]
+  - [so_plain, so_e23@r0.25_s0.10]
+  - [wo_plain, wo_e23@r0.25_s0.10]
+reference_method: null
+# SHAP explains the enhanced GA (the reference implementation of the enhancement) since there is
+# no reference method.
+shap_method: ga_e@r0.25_s0.10
+ablation_methods: []
+sweep_runs: 0
+results_dir: results_confirm
