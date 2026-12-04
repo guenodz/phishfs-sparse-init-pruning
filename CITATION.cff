@@ -10,7 +10,7 @@ authors:
 version: 1.0.0
 license: MIT
 # doi: TODO (filled in after the Zenodo release)
-# repository-code: TODO (GitHub URL)
+repository-code: "https://github.com/guenodz/phishfs-sparse-init-pruning"
 keywords:
   - feature selection
   - metaheuristics
