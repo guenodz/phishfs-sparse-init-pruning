@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Guendouz
     given-names: Mohamed
-    affiliation: "Department of Telecommunications, University of Saida Dr. Tahar Moulay, Algeria"
+    affiliation: "Department of Telecommunications, University of Saida Dr. Moulay Tahar, Algeria"
     # orcid: "https://orcid.org/TODO"
 version: 1.0.1
 date-released: "2026-12-06"
