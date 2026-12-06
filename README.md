@@ -42,13 +42,13 @@ experiments/
   configs/feature_cost.csv       extraction-cost tier (url / page / external) of every feature
   configs/*.yaml                 other configurations of the pipeline (smoke test, optimizer
                                  sanity check, earlier designs); needed by the unit tests
-  scripts/                       post-hoc analyses and the paper's figures and appendix tables
+  scripts/                       post-hoc analyses, the paper's figures and the supplementary tables
   results_confirm/
     raw/main/<dataset>/<method>/a0.99/run_<i>.json   one record per run (see below)
     tables/, figures/            outputs of the main analysis
     post_hoc/                    equivalence tests and subset-size analysis
     features/                    cost tiers, selection frequency, SHAP
-    appendix.tex                 the paper's appendix tables
+    supplementary.tex            the paper's Supplementary Material (sections S1-S7)
     env/                         Python, platform and package versions of the run
     run.log                      progress log with wall-clock times
 ```
@@ -80,7 +80,8 @@ uv run --locked python -m phishfs.analysis --results results_confirm --config co
 uv run --locked python scripts/post_hoc.py
 uv run --locked python scripts/convergence_panels.py
 uv run --locked python scripts/feature_analysis.py     # SHAP part needs the datasets (step 3)
-uv run --locked python scripts/appendix.py
+uv run --locked python scripts/supplementary.py
+uv run --locked python scripts/graphical_abstract.py
 ```
 
 The main analysis skips SHAP and the PhiUSIIL saturation analysis, with a note, when the datasets
@@ -99,7 +100,8 @@ are not on disk.
 | Table: cost tiers; table: agreement | `results_confirm/features/cost_tiers.tex`, `agreement.tex` (`scripts/feature_analysis.py`) |
 | Figures: selection frequency, SHAP | `results_confirm/features/selection_frequency.pdf`, `shap_enhanced_so.pdf` (`scripts/feature_analysis.py`) |
 | Figure: PhiUSIIL saturation | `results_confirm/figures/saturation.pdf` (main analysis, needs the dataset) |
-| Appendices A-G | `results_confirm/appendix.tex` (`scripts/appendix.py`) |
+| Supplementary Material, sections S1-S7 | `results_confirm/supplementary.tex` (`scripts/supplementary.py`) |
+| Graphical abstract | `results_confirm/figures/graphical_abstract.{pdf,png}` (`scripts/graphical_abstract.py`) |
 | Feature cost tiers | `configs/feature_cost.csv` (`scripts/feature_cost_labels.py`) |
 
 ## 3. Re-run the experiments
@@ -158,3 +160,12 @@ archived release.
 
 The experiment code was written with the assistance of an AI tool (Claude, Anthropic); the author
 reviewed and tested it and is responsible for it.
+
+## Changes
+
+- **1.0.1** (2026-12-06): the paper's appendices became a separate Supplementary Material
+  (`scripts/supplementary.py` and `results_confirm/supplementary.tex` replace `appendix.py` and
+  `appendix.tex`); the PhiUSIIL saturation figure shows the 20 best features; added the
+  graphical-abstract script; figures refreshed to the versions in the paper. No change to the
+  pipeline, the runs or any reported number.
+- **1.0.0** (2026-12-04): first release.

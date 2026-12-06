@@ -5,11 +5,12 @@ type: software
 authors:
   - family-names: Guendouz
     given-names: Mohamed
-    # affiliation: TODO
+    affiliation: "Department of Telecommunications, University of Saida Dr. Tahar Moulay, Algeria"
     # orcid: "https://orcid.org/TODO"
-version: 1.0.0
+version: 1.0.1
+date-released: "2026-12-06"
 license: MIT
-doi: 10.5281/zenodo.24846489
+doi: 10.5281/zenodo.24846488  # concept DOI, resolves to the latest version
 repository-code: "https://github.com/guenodz/phishfs-sparse-init-pruning"
 keywords:
   - feature selection

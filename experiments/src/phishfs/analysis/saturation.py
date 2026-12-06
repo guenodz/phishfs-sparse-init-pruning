@@ -17,6 +17,7 @@ from phishfs.run import prepare_split  # noqa: E402
 DATASET = "phiusiil"
 N_SAMPLE = 50_000
 TOP = 10
+FIG_TOP = 20  # features shown in the figure (best first); the rest add nothing to the point
 HIGHLIGHT = "URLSimilarityIndex"
 
 
@@ -56,8 +57,9 @@ def saturation_table(res: pd.DataFrame, majority: float, n_rows: int, top: int =
     return tex_table(caption, "tab:saturation", "rlc", ["Rank", "Feature", "CV accuracy"], rows)
 
 
-def saturation_figure(res: pd.DataFrame, majority: float):
+def saturation_figure(res: pd.DataFrame, majority: float, top: int = FIG_TOP):
     apply_plot_style()
+    res = res.head(top)
     n = len(res)
     fig, ax = plt.subplots(figsize=(DOUBLE_COL_IN / 2, 0.12 * n + 1.0))
     y = np.arange(n)[::-1]
@@ -65,10 +67,10 @@ def saturation_figure(res: pd.DataFrame, majority: float):
     ax.barh(y, res["acc_mean"], xerr=res["acc_std"], color=colors, height=0.7,
             error_kw={"elinewidth": 0.5})
     ax.axvline(majority, color="black", ls="--", lw=0.8, label=f"Majority class ({majority:.3f})")
-    ax.set_yticks(y, [f.replace("$", r"\$") for f in res["feature"]], fontsize=5)
+    ax.set_yticks(y, [f.replace("$", r"\$") for f in res["feature"]], fontsize=6)
     ax.set_xlim(0.0, 1.0)  # untruncated bars: lengths stay proportional to accuracy
     ax.set_xlabel("Single-feature CV accuracy (depth-3 tree)")
-    ax.legend(loc="lower right", frameon=False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False)
     return fig
 
 
