@@ -15,12 +15,15 @@ original sources and checks their SHA-256 hashes.
 
 Two add-ons for any binary metaheuristic used as a wrapper feature selector:
 
-- **E2, MI-guided sparse initialization**: each agent starts with about 25% of the features
+- **E2, MI-guided sparse initialization** (called **SI** in the paper): each agent starts with about 25% of the features
   (`rho = 0.25`), drawn with inclusion probabilities that decrease with the feature's
   mutual-information rank.
-- **E3, budget-capped best-solution pruning**: the best solution is pruned feature by feature
+- **E3, budget-capped best-solution pruning** (called **PR** in the paper): the best solution is pruned feature by feature
   (lowest mutual information first); every pruning evaluation is charged to the same budget as
   the search, capped at 10% of it (`s = 0.10`).
+
+The paper names the two add-ons SI and PR; the code, configurations, run records and the
+figures in this release use E2 and E3, and "E2+E3" corresponds to the paper's "SI+PR".
 
 Six optimizers (GA, PSO, GWO, DBO, SO, WO), each run plain and with E2+E3, plus three references
 (MI filter, L1-regularized logistic regression, all features), on six phishing datasets, with ten
