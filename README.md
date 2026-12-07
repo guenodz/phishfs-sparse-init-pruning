@@ -2,8 +2,8 @@
 
 Code and results for the paper
 
-> M. Guendouz, *Filter-Guided Sparse Initialization and Best-Solution Pruning for Compact Wrapper
-> Feature Selection in Phishing Website Detection* (submitted to Swarm and Evolutionary Computation).
+> M. Guendouz, *Optimizer-Independent Sparse Initialization and Best-Solution Pruning for Compact,
+> Stable Metaheuristic Feature Selection in Phishing Detection* (submitted to Swarm and Evolutionary Computation).
 
 The repository contains the experiment pipeline (`experiments/src/phishfs`), the configuration of
 the study (`experiments/configs/confirm.yaml`), the per-run records of all 900 runs
